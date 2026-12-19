@@ -1,15 +1,23 @@
+[![Demid Zyryanov — Go, TypeScript and PostgreSQL](assets/cover.jpg)](https://zyryanovdio.github.io/zyryanovdio/)
+
 # Demid Zyryanov
 
-Backend and full-stack developer studying software engineering at HSE University. I work with Go, TypeScript, React and PostgreSQL. I am looking for a part-time remote role or a hybrid position in Moscow.
+I build APIs and web apps and study software engineering at HSE University. I’m looking for a part-time remote role or a hybrid role in Moscow.
+
+[Portfolio](https://zyryanovdio.github.io/zyryanovdio/) · [Telegram](https://t.me/dionoctis) · [Русский](README.md)
+
+## Handling a lost response
+
+The CRM saved the lead but the client never received the confirmation. Should a retry create a second lead? [Try it in your browser](https://zyryanovdio.github.io/zyryanovdio/#lab).
+
+The [Go implementation](go-example/inbox.go) serializes writes in memory. The [concurrency test](go-example/inbox_test.go) starts 64 goroutines competing for a single key with two different payloads. The [TypeScript implementation](example/leads.ts) uses a SQLite unique constraint. A [contract test](example/contract.test.ts) compares the browser WebAssembly build against SQLite.
+
+Run `./check.sh` with Go 1.27, Node.js 24 and a C compiler for the race detector.
+
+## Selected work
 
 - [Glavles](projects/crm.md) — connected a lead form to a CRM, handled retries and preserved customer history when merging contacts.
-- [Buddy](projects/buddy.md) — built knowledge retrieval, access requests and conversation history for a team onboarding prototype at Avito Hack&Change.
-- [AvtoPromResurs](projects/shop.md) — implemented an e-commerce authentication API and tested concurrent session requests.
+- [AvtoPromResurs](projects/shop.md) — implemented an e-commerce authentication API and tested concurrent session refresh requests.
+- [Buddy](projects/buddy.md) — built knowledge retrieval and access requests for a team onboarding prototype at Avito Hack&Change.
 
-The original repositories are private. My [standalone TypeScript example](example/leads.ts) demonstrates how a database constraint keeps retries from duplicating a request. Run the [tests](example/leads.test.ts) with Node.js 24 or later.
-
-```sh
-node --test example/leads.test.ts
-```
-
-[Telegram](https://t.me/dionoctis) · [Русский](README.md)
+The project repositories are private. The public example is a standalone implementation with synthetic data.

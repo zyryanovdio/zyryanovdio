@@ -1,36 +1,29 @@
-[![Демид Зырянов · Backend & Fullstack Developer · Перейти в интерактивное портфолио](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/hero.png)](https://zyryanovdio.github.io/zyryanovdio/)
+[![Демид Зырянов — Backend / Full-stack developer. Go, TypeScript, PostgreSQL](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/cover.jpg)](https://zyryanovdio.github.io/zyryanovdio/)
 
-<div align="center">
+**[Портфолио ↗](https://zyryanovdio.github.io/zyryanovdio/)**　 [Запустить Go в браузере](https://zyryanovdio.github.io/zyryanovdio/#lab)　 [Telegram](https://t.me/dionoctis)　 [English](https://github.com/zyryanovdio/zyryanovdio/blob/main/EN.md)
 
-**[Открыть портфолио ↗](https://zyryanovdio.github.io/zyryanovdio/)**　 · 　[Пример кода](https://github.com/zyryanovdio/zyryanovdio/tree/main/example)　 · 　[Telegram](https://t.me/dionoctis)　 · 　[English](https://github.com/zyryanovdio/zyryanovdio/blob/main/EN.md)
-
-</div>
-
-Учусь на программной инженерии в НИУ ВШЭ. Пишу веб-сервисы на Go и TypeScript. Особенно люблю задачи, где за простым действием пользователя скрывается интересная инженерная проблема.
-
-**Ищу частичную занятость** — удалённо или в гибридном формате в Москве.
-
-## Избранные проекты
-
-[**01　Главлес　↗**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/crm.md)　 Сайт и CRM для отдела продаж
-
-Связал формы с CRM, защитил заявки от дублей и сохранил историю обращений при объединении контактов.  
-`Go` `React` `TypeScript` `PostgreSQL`
-
-[**02　Buddy　↗**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/buddy.md)　 ИИ-помощник для стажёров · Avito Hack&Change
-
-Разработал поиск по базе знаний и запросы доступа. Добавил проверку источников и разделил данные команд.  
-`Go` `React` `OpenAPI` `Docker Compose`
-
-[**03　АвтоПромРесурс　↗**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/shop.md)　 Интернет-магазин
-
-Реализовал API авторизации и проверил, что происходит, когда две вкладки одновременно обновляют сессию.  
-`TypeScript` `Express` `Prisma` `PostgreSQL`
+Учусь на программной инженерии в НИУ ВШЭ. Разрабатываю API и веб-приложения. Ищу работу на неполный день, удалённо или в гибридном формате в Москве.
 
 ## Два запроса, одна заявка
 
-Что произойдёт, если сервер сохранит заявку, а клиент потеряет соединение и нажмёт «Отправить» ещё раз?
+В «Главлесе» я связал формы сайта с CRM. Один из сценариев разобрал отдельно в открытом коде. Сервер принял заявку, клиент потерял ответ и отправил форму повторно. Как вернуть прежний номер заявки и сохранить исходные данные?
 
-[**Проверить в браузере ↗**](https://zyryanovdio.github.io/zyryanovdio/#lab)　 · 　[TypeScript + SQLite](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/leads.ts)　 · 　[Четыре теста](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/leads.test.ts)
+- [**Go**](https://github.com/zyryanovdio/zyryanovdio/blob/main/go-example/inbox.go) · Защищаю запись мьютексом. В [тесте](https://github.com/zyryanovdio/zyryanovdio/blob/main/go-example/inbox_test.go) за один ключ конкурируют 64 горутины.
+- [**TypeScript и SQLite**](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/leads.ts) · База проверяет уникальность пары `(project, request_key)` при вставке. При конфликте сравниваю содержимое заявок.
 
-<sub>Исходные проекты закрыты. Для демонстрации я отдельно воспроизвёл сценарий из CRM на вымышленных данных.</sub>
+[Сравнение ответов WebAssembly и SQLite](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/contract.test.ts) · [Результаты CI](https://github.com/zyryanovdio/zyryanovdio/actions/workflows/checks.yml)
+
+## Проекты
+
+<a href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/crm.md"><img src="https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/docs/glavles.webp" width="49%" alt="Сайт Главлеса"></a><a href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/shop.md"><img src="https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/docs/shop.webp" width="49%" alt="Магазин АвтоПромРесурс"></a>
+
+[**Главлес**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/crm.md) · Go, React, FastAPI, PostgreSQL<br>
+Связал сайт с CRM, добавил импорт контактов и сохранил историю обращений при объединении карточек.
+
+[**АвтоПромРесурс**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/shop.md) · TypeScript, Express, Prisma, PostgreSQL<br>
+Реализовал API авторизации и проверил одновременное обновление сессии в двух вкладках.
+
+[**Buddy**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/buddy.md) · Go, React, OpenAPI, Docker Compose<br>
+Для командного прототипа на Avito Hack&amp;Change сделал поиск по материалам команды и заявки на доступ с подтверждением.
+
+Исходные репозитории закрыты. [Открытый пример](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/README.md) работает на тестовых данных.
