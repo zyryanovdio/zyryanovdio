@@ -38,8 +38,7 @@ a svg {width:.85em;height:.85em;vertical-align:-.025em}
 .wrap {width:min(calc(100% - var(--pad) * 2),1360px);margin:auto}
 header,nav,.links,.primary,.source,footer {display:flex;align-items:center}
 header {justify-content:space-between;height:clamp(74px,6.2vw,96px)}
-.mark {display:flex}
-.mark svg {width:57px;height:27px}
+.mark {font-size:clamp(18px,1.65vw,26px);letter-spacing:-.045em;font-weight:670}
 nav {gap:clamp(24px,3vw,48px);font-weight:500;letter-spacing:-.02em}
 nav a {padding:12px 0}
 nav svg,.source svg {color:var(--accent)}
@@ -103,7 +102,6 @@ footer a:hover {color:var(--fg)}
   :root {--pad:5vw}
   header {height:64px}
   nav {gap:4vw;font-size:clamp(13px,3.55vw,16px)}
-  .mark svg {width:41px;height:20px}
   .intro {background:var(--ink)}
   .intro .wrap {display:flex;flex-direction:column}
   .picture {position:relative;inset:auto;width:100vw;margin-left:-5vw;height:69vw;mask-image:linear-gradient(#000 75%,transparent)}
@@ -142,4 +140,9 @@ footer a:hover {color:var(--fg)}
     inset:0;
     background:url(weave.svg) left center/32% auto repeat-y;
   }
+}
+@media(max-width:540px){
+  header {height:auto;display:block;padding-top:14px}
+  nav {justify-content:space-between;font-size:15px;gap:8px}
+  .mark {font-size:20px}
 }
