@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Демид Зырянов — Backend & Fullstack</title>
+<meta name="description" content="Go, TypeScript, PostgreSQL. Веб-сервисы, интеграции и автоматизация. Три проекта и открытый пример кода.">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:image" content="https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/hero.png">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='8' fill='%23ceff55'/%3E%3Cpath d='M9 10h24L9 32h24' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E">
+</head>
+<body>
+<header><a class="brand" href="#home" aria-label="Демид Зырянов">DZ<span>.</span></a>
+<nav><a href="#work">Проекты</a><a href="#lab">Код</a><a href="https://github.com/zyryanovdio">GitHub ↗</a></nav>
+<a class="contact" href="https://t.me/dionoctis">Написать ↗</a></header>
+<main id="home">
+<section class="hero">
+<div class="type"><div class="label"><i></i>Открыт к работе</div>
+<h1>Демид<br>Зырянов</h1>
+<p>Backend &amp; Fullstack Developer</p>
+<div class="meta">Go <b>/</b> TypeScript <b>/</b> PostgreSQL</div>
+</div>
+<div class="stage">
+<img src="knot.webp" alt="" width="1350" height="1350" fetchpriority="high"><canvas aria-hidden="true"></canvas>
+</div>
+<div class="stagecontrol" hidden><button id="mode" aria-label="Сменить цвет отражений">Цвет 01 / 03</button><button id="pause" aria-label="Остановить вращение">Ⅱ</button></div>
+</section>
+<div class="line"><a href="#work">Смотреть проекты ↓</a><span>НИУ ВШЭ · Программная инженерия</span><span>Москва &nbsp; / &nbsp; <time>—</time></span></div>
+<section class="section" id="work">
+<div class="tag">01 / Опыт</div>
+<div><h2>Три проекта</h2>
+<p class="intro">Связываю сайты с CRM, разрабатываю API и проверяю, как сервисы ведут себя при сбоях. Ниже — три задачи, с которыми я работал.</p></div>
+</section>
+<div class="works">
+<details open><summary><span class="num">01</span><strong>Главлес</strong><small>Сайт и CRM</small><span class="plus">+</span></summary>
+<div class="inside"><div class="label">Go · React · PostgreSQL</div><div><h3>Два запроса, одна заявка</h3><p>Если связь пропадает после записи в базу, клиент может отправить форму ещё раз. Я сохранил ключ операции при повторе запроса. Менеджер видит одно обращение, а посетитель получает подтверждение.</p>
+<p>В CRM реализовал поиск, импорт контактов и объединение карточек без потери истории.</p><a href="#lab">Попробовать повторную отправку ↓</a></div></div></details>
+<details><summary><span class="num">02</span><strong>Buddy</strong><small>ИИ-помощник</small><span class="plus">+</span></summary>
+<div class="inside"><div class="label">Go · React · OpenAPI</div><div><h3>Первый день стажёра</h3><p>На Avito Hack&amp;Change я разработал поиск по базе знаний и запросы доступа. Добавил проверку источников для ответов модели, изоляцию данных команд и обработку сбоев внешнего сервиса.</p><p>Собрал локальный MVP на тестовых данных. Стенд запускается в Docker Compose.</p><a href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/buddy.md">Разбор на GitHub ↗</a></div></div></details>
+<details><summary><span class="num">03</span><strong>АвтоПромРесурс</strong><small>Интернет-магазин</small><span class="plus">+</span></summary>
+<div class="inside"><div class="label">TypeScript · Express · Prisma</div><div><h3>Когда открыты две вкладки</h3><p>Разработал API авторизации для покупателей и сотрудников. Две вкладки могут одновременно запросить обновление сессии, поэтому я проверил этот сценарий параллельными запросами в интеграционных тестах.</p><p>Настроил разграничение ролей, подготовил миграции и инструкцию по откату.</p><a href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/shop.md">Разбор на GitHub ↗</a></div></div></details>
+</div>
+<section class="section" id="lab"><div class="tag">02 / Пример кода</div><div><h2>Что будет при повторе?</h2>
+<p class="intro">Отправьте тестовую заявку дважды, затем измените её тему с тем же ключом. Демо работает в памяти браузера. Все данные вымышлены.</p>
+<div class="console"><div class="top"><span>POST /leads</span><button id="reset">Сбросить ↺</button></div>
+<div class="fields"><span>Ключ <b>demo-01</b></span><label>Тема <select id="topic"><option>Расчёт</option><option>Консультация</option></select></label></div>
+<button class="submit" id="send">Отправить заявку →</button><div class="res" aria-live="polite"><div id="result">Ожидание запроса</div><span id="count">Записей в базе · 0</span></div></div>
+<a class="repo" href="https://github.com/zyryanovdio/zyryanovdio/tree/main/example">Реализация на TypeScript и SQLite · 4 теста ↗</a></div></section>
+</main>
+<footer><div class="tag">03 / Контакты</div><div><h2>На связи<span>.</span></h2><p class="intro">Ищу частичную занятость с гибким графиком. Удалённо или в гибридном формате в Москве.</p>
+<a class="contact" href="https://t.me/dionoctis">Telegram ↗</a> <a class="repo" href="https://github.com/zyryanovdio">GitHub ↗</a></div></footer>
+<script type="module" src="app.js"></script>
+</body></html>
