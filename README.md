@@ -1,21 +1,36 @@
-![Демид Зырянов — Backend и Fullstack, НИУ ВШЭ](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/cover.png)
+[![Демид Зырянов · Backend & Fullstack Developer · Перейти в интерактивное портфолио](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/hero.png)](https://zyryanovdio.github.io/zyryanovdio/)
 
-Пишу веб-сервисы на Go и TypeScript. Мне интересно, что происходит после нажатия кнопки «Отправить» — как заявка попадает к нужному сотруднику и что увидит пользователь, если ответ потеряется по дороге.
+<div align="center">
 
-**Открыт к работе** · частичная занятость · удалённо или гибрид в Москве
+**[Открыть портфолио ↗](https://zyryanovdio.github.io/zyryanovdio/)**　 · 　[Пример кода](https://github.com/zyryanovdio/zyryanovdio/tree/main/example)　 · 　[Telegram](https://t.me/dionoctis)　 · 　[English](https://github.com/zyryanovdio/zyryanovdio/blob/main/EN.md)
+
+</div>
+
+Учусь на программной инженерии в НИУ ВШЭ. Пишу веб-сервисы на Go и TypeScript. Особенно люблю задачи, где за простым действием пользователя скрывается интересная инженерная проблема.
+
+**Ищу частичную занятость** — удалённо или в гибридном формате в Москве.
 
 ## Избранные проекты
 
-| Проект | Что я сделал | Технологии |
-| :--- | :--- | :--- |
-| [**Главлес**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/crm.md) | Связал формы сайта с CRM. Добавил обработку повторных запросов и объединение контактов с сохранением истории. | Go, React, TypeScript, PostgreSQL |
-| [**Buddy**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/buddy.md) | Разработал поиск по базе знаний и запросы доступа для ИИ-помощника стажёров на Avito Hack&Change. | Go, React, OpenAPI, Docker Compose |
-| [**АвтоПромРесурс**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/shop.md) | Реализовал авторизацию для интернет-магазина и проверил поведение сессий при параллельных запросах. | TypeScript, Express, Prisma, PostgreSQL |
+[**01　Главлес　↗**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/crm.md)　 Сайт и CRM для отдела продаж
 
-## Пример кода
+Связал формы с CRM, защитил заявки от дублей и сохранил историю обращений при объединении контактов.  
+`Go` `React` `TypeScript` `PostgreSQL`
 
-[**Одна заявка после двух отправок**](https://github.com/zyryanovdio/zyryanovdio/tree/main/example) · [Реализация](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/leads.ts) · [Четыре теста](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/leads.test.ts)
+[**02　Buddy　↗**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/buddy.md)　 ИИ-помощник для стажёров · Avito Hack&Change
 
-Собрал небольшой пример с TypeScript и SQLite по мотивам задачи из CRM. Его можно запустить на Node.js 24+ без установки пакетов. Исходные проекты закрыты, в примере используются вымышленные данные.
+Разработал поиск по базе знаний и запросы доступа. Добавил проверку источников и разделил данные команд.  
+`Go` `React` `OpenAPI` `Docker Compose`
 
-[Написать в Telegram](https://t.me/dionoctis) · [English summary](https://github.com/zyryanovdio/zyryanovdio/blob/main/EN.md)
+[**03　АвтоПромРесурс　↗**](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/shop.md)　 Интернет-магазин
+
+Реализовал API авторизации и проверил, что происходит, когда две вкладки одновременно обновляют сессию.  
+`TypeScript` `Express` `Prisma` `PostgreSQL`
+
+## Два запроса, одна заявка
+
+Что произойдёт, если сервер сохранит заявку, а клиент потеряет соединение и нажмёт «Отправить» ещё раз?
+
+[**Проверить в браузере ↗**](https://zyryanovdio.github.io/zyryanovdio/#lab)　 · 　[TypeScript + SQLite](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/leads.ts)　 · 　[Четыре теста](https://github.com/zyryanovdio/zyryanovdio/blob/main/example/leads.test.ts)
+
+<sub>Исходные проекты закрыты. Для демонстрации я отдельно воспроизвёл сценарий из CRM на вымышленных данных.</sub>
