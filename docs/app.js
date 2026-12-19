@@ -30,3 +30,39 @@ if ('IntersectionObserver' in window) {
 } else {
   start()
 }
+
+// Without JavaScript all categories remain available through native details.
+const tools = document.querySelector('.tools')
+const query = tools.querySelector('[type="search"]')
+const codeOnly = tools.querySelector('[type="checkbox"]')
+const categories = [...document.querySelectorAll('.collection')]
+const empty = document.querySelector('.empty')
+const normalize = value => value.toLowerCase().replaceAll('ё', 'е')
+const entries = categories.map(group => [...group.querySelectorAll('.entry')].map(row => ({
+  row,
+  text: normalize([...row.querySelectorAll('h4,small,p')].map(node => node.textContent).join(' ')),
+})))
+
+function filter() {
+  const terms = normalize(query.value).trim().split(/\s+/).filter(Boolean)
+  const filtering = terms.length > 0 || codeOnly.checked
+  let count = 0
+  categories.forEach((group, index) => {
+    let matches = 0
+    for (const { row, text } of entries[index]) {
+      row.hidden = (codeOnly.checked && !row.classList.contains('code')) ||
+        terms.some(term => !text.includes(term))
+      if (!row.hidden) matches++
+    }
+    group.hidden = !matches
+    group.querySelector('summary span').textContent = matches
+    group.open = filtering && matches > 0
+    count += matches
+  })
+  tools.querySelector('output').textContent = filtering ? 'Найдено ' + count : ''
+  empty.hidden = count > 0
+}
+
+tools.hidden = false
+tools.addEventListener('input', filter)
+filter()

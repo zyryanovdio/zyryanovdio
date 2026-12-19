@@ -9,9 +9,9 @@
   <meta property="og:image" content="https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/cover.jpg">
   <link rel="icon" href="icon.png">
   <link rel="preload" href="golos-text-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="stylesheet" href="trace.css">
-  <script type="module" src="app.js?v=2"></script>
+  <script type="module" src="app.js?v=4"></script>
 </head>
 <body id="home">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -20,7 +20,7 @@
   <header class="wrap" id="top">
     <a class="mark" href="#top">zyryanovdio</a>
     <nav>
-      <a href="#work">Проекты</a>
+      <a href="#archive">Все работы</a>
       <a href="#lab">Код</a>
       <a href="https://github.com/zyryanovdio">GitHub <svg><use href="#arrow"/></svg></a>
       <a href="https://t.me/dionoctis">Telegram <svg><use href="#arrow"/></svg></a>
@@ -36,13 +36,13 @@
           <p class="bio">Пишу на Go и TypeScript, работаю с PostgreSQL. <br>Учусь на программной инженерии в ВШЭ.</p>
           <div class="links">
             <a class="primary" href="#lab"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M7 4 1 10 7 16 M17 4 23 10 17 16 M14 1 10 19" stroke="currentColor" stroke-width="2" fill="none"/></svg> Запустить пример на Go</a>
-            <a class="plain" href="#work">К проектам ↓</a>
+            <a class="plain" href="#work">Проекты ↓</a>
           </div>
         </div>
       </div>
     </section>
     <section class="wrap work" id="work">
-      <h2>Проекты</h2>
+      <h2>Избранные проекты</h2>
       <div class="spread">
         <a class="case" href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/crm.md">
           <figure><img src="glavles.webp" width="960" height="600" alt="Главная страница строительной компании"></figure>
@@ -62,6 +62,7 @@
         <div><p>На хакатоне сделал поиск по базе знаний для помощника стажёров. Разделил данные команд и добавил подтверждение заявок на доступ.</p>
         <small>Go · React · OpenAPI · Docker Compose</small></div>
       </a>
+      <a class="catalog-link" href="#archive">Все работы по направлениям ↓</a>
     </section>
     <section class="wrap lab" id="lab">
       <div>
@@ -75,6 +76,56 @@
         </div>
       </div>
       <div id="demo"><p>Первая отправка создаёт запись (201). Повтор возвращает тот же номер (200). Если изменить тему и оставить ключ, возникнет конфликт (409).</p></div>
+    </section>
+    <section class="wrap archive" id="archive">
+      <h2>Все работы</h2>
+      <div class="tools" hidden><label>Поиск <input type="search" placeholder="Название или технология" autocomplete="off"></label><label><input type="checkbox"> Только с кодом</label><output aria-live="polite"></output></div>
+      <details class="collection">
+        <summary>Веб-сервисы и интеграции <span>11</span></summary>
+        <article class="entry code"><div><h4>Контур CRM</h4><small>Go · React · PostgreSQL</small></div><p>Многопроектная CRM. Импорт контактов из CSV, назначение менеджера и объединение карточек с сохранением истории. В открытом примере два конкурирующих запроса пытаются создать одну заявку.</p><a aria-label="Открыть Контур CRM на GitHub" href="https://github.com/zyryanovdio/zyryanovdio/blob/main/go-example/inbox_test.go">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry"><div><h4>Главлес</h4><small>Astro · FastAPI · Go</small></div><p>Сайт строительной компании. Форма передаёт обращение в CRM. Повтор после сетевой ошибки возвращает номер уже созданной заявки.</p><a aria-label="Открыть Главлес на GitHub" href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/crm.md">Разбор <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry"><div><h4>АвтоПромРесурс</h4><small>TypeScript · Express · Prisma</small></div><p>Интернет-магазин. Регистрация, разграничение ролей и продление сессии. В разборе показан случай, когда две вкладки одновременно обновляют один токен.</p><a aria-label="Открыть АвтоПромРесурс на GitHub" href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/shop.md">Разбор <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Умно</h4><small>Python · SQLite · Telegram</small></div><p>Бот и кабинет ученика работают с одной базой заданий. В примере два обработчика забирают уведомления из очереди. Если доставка не подтверждена, задание ждёт проверки.</p><a aria-label="Открыть Умно на GitHub" href="https://github.com/zyryanovdio/telegram-workflows/blob/main/delivery.py">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Telegram MCP</h4><small>Python · Telethon · FastMCP</small></div><p>Локальный сервер для чтения и поиска сообщений. Курсор страницы связан с исходным запросом. При смене запроса продолжить старую выдачу нельзя.</p><a aria-label="Открыть Telegram MCP на GitHub" href="https://github.com/zyryanovdio/telegram-workflows/blob/main/cursor.py">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Нейтраль</h4><small>TypeScript · Telegram Mini App</small></div><p>Сайт, бот и мини-приложение. В открытом примере функция retry_delay выбирает паузу перед повтором с учётом срока, который запросил сервис. Это адаптация на Python.</p><a aria-label="Открыть Нейтраль на GitHub" href="https://github.com/zyryanovdio/telegram-workflows/blob/main/delivery.py">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>HUB</h4><small>React · Express</small></div><p>Бронирование студии. Календарь показывает шесть полных недель, учитывает местное время и возвращает отменённую бронь в список доступных интервалов.</p><a aria-label="Открыть HUB на GitHub" href="https://github.com/zyryanovdio/booking-calendar/blob/main/calendar.mjs">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry"><div><h4>АргументСтрой</h4><small>JavaScript · PHP</small></div><p>Сайт строительной компании с калькулятором стоимости и несколькими формами для связи. Статические страницы открываются без серверной сборки.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Медиапортфолио</h4><small>React · Vite · Node.js</small></div><p>Архив публикаций с панелью управления. Инерционная прокрутка и реакция элементов на указатель используют один цикл requestAnimationFrame, который останавливается в покое.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Планировщик для VK</h4><small>Python · SQLite</small></div><p>Прототип редакционного календаря. Собирает публикацию из утверждённых фрагментов и учитывает лимит расходов. Сценарий публикации проверялся на подменных ответах API.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Перенос веб-сервисов</h4><small>Docker Compose · PostgreSQL</small></div><p>Подготовка к переносу нескольких сайтов. Отдельные контейнеры, миграции БД, локальная проверка и план отката. Реальные конфигурации серверов закрыты.</p><span>Описание</span></article>
+      </details>
+      <details class="collection">
+        <summary>Приложения и обработка сигналов <span>10</span></summary>
+        <article class="entry code"><div><h4>Sona</h4><small>SwiftUI · AVFoundation · Accelerate</small></div><p>Офлайн-плеер для iOS. Строит форму сигнала по пикам всех каналов, читая аудиофайл блоками. Тест создаёт стереофайл с пиками по разные стороны границы блока.</p><a aria-label="Открыть Sona на GitHub" href="https://github.com/zyryanovdio/swift-audio-core/blob/main/Sources/AudioCore/Waveform.swift">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Аудиодвижок для macOS</h4><small>Swift · Core Audio</small></div><p>При отказе нового аудиовыхода восстанавливает предыдущий маршрут и состояние воспроизведения. В тестах устройство подменяется программно.</p><a aria-label="Открыть Аудиодвижок для macOS на GitHub" href="https://github.com/zyryanovdio/swift-audio-core/blob/main/Sources/AudioCore/OutputRouteTransaction.swift">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>DIONOCTIS Live</h4><small>Swift · Metal</small></div><p>Визуализатор в реальном времени. Разделяет сигнал на три полосы и передаёт изменения уровня в графические сцены. При смене частоты дискретизации сбрасывает неполный блок.</p><a aria-label="Открыть DIONOCTIS Live на GitHub" href="https://github.com/zyryanovdio/swift-audio-core/blob/main/Sources/AudioCore/Analyzer.swift">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>FormulaPad</h4><small>Swift · JavaScript</small></div><p>Редактор формул и тетрадей для Mac. Проверяет структуру сохранённого файла и восстанавливает последнюю читаемую версию после повреждения.</p><a aria-label="Открыть FormulaPad на GitHub" href="https://github.com/zyryanovdio/swift-app-logic/blob/main/Sources/AppLogic/Storage.swift">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry"><div><h4>FormulaInk</h4><small>AppKit · C++ · ONNX Runtime</small></div><p>Локальное распознавание формул. Декодер собирает запись из токенов модели. Перед созданием PNG приложение проверяет размеры отрисованной формулы.</p><span>Описание</span></article>
+        <article class="entry code"><div><h4>Home Routine</h4><small>SwiftUI · SwiftData</small></div><p>Повторяющиеся домашние дела и напоминания. Месячный интервал вычисляется по календарю. В тесте 31 января переходит в 29 февраля.</p><a aria-label="Открыть Home Routine на GitHub" href="https://github.com/zyryanovdio/swift-app-logic/blob/main/Sources/AppLogic/TaskFrequency.swift">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Fair Trade</h4><small>SwiftUI</small></div><p>Пошаговая игра. При возврате хода к первому игроку увеличивается номер раунда. Карты разных категорий расходуются независимо.</p><a aria-label="Открыть Fair Trade на GitHub" href="https://github.com/zyryanovdio/swift-app-logic/blob/main/Sources/AppLogic/Turns.swift">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry"><div><h4>Проверка черновиков</h4><small>XCTest · Vision</small></div><p>Прототип автоматизации iOS. Перед действием проверяет видимость публикации по распознанному тексту интерфейса. При неопределённом результате останавливается.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Клиент для двух устройств</h4><small>SwiftUI · Node.js</small></div><p>Прототип для iPhone и iPad с единым сервером обработки текста и изображений. Для автономной проверки предусмотрен локальный обработчик тестовых запросов.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Адаптация Mixxx</h4><small>C++ · Qt · MIDI</small></div><p>Локальная доработка открытого проекта Mixxx для macOS. Настройка интерфейса и привязок контроллера, регрессионные проверки. Базовый движок разработан командой Mixxx.</p><span>Описание</span></article>
+      </details>
+      <details class="collection">
+        <summary>Хакатоны и прототипы <span>5</span></summary>
+        <article class="entry"><div><h4>Buddy</h4><small>Go · React · OpenAPI</small></div><p>Командный прототип Avito Hack&amp;Change. Поиск в базе знаний команды и запросы доступа с подтверждением. Мой вклад и границы тестового стенда описаны отдельно.</p><a aria-label="Открыть Buddy на GitHub" href="https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/buddy.md">Разбор <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry"><div><h4>Кредитный кабинет</h4><small>Python · SQL · Docker</small></div><p>Хакатонный прототип на синтетических данных. Заявка проходит через уточнение сведений, решение по версии правил и отдельное подтверждение клиентом.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Кампус МГИМО</h4><small>Node.js · JavaScript</small></div><p>Прототип цифрового деканата. В одном интерфейсе собраны расписание, оценки, обращения и уведомления. Формы и сводка работают через API.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Rofles</h4><small>Kotlin · UIKit · Bluetooth</small></div><p>Мобильный прототип для СберKids. Два устройства обмениваются событиями по Bluetooth, результат взаимодействия попадает в коллекцию. Есть отдельные реализации для Android и iPhone.</p><span>Описание</span></article>
+        <article class="entry code"><div><h4>Пересядь</h4><small>TypeScript · WebGL</small></div><p>Однокнопочная 3D-аркада. Симуляция обрабатывает выбор маршрута, паузы и слишком ранние нажатия независимо от отрисовки. Переходы можно воспроизвести в тестах.</p><a aria-label="Открыть Пересядь на GitHub" href="https://github.com/zyryanovdio/peresyad-engine/blob/main/src/simulation.ts">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+      </details>
+      <details class="collection">
+        <summary>Инструменты для учёбы <span>7</span></summary>
+        <article class="entry code"><div><h4>University IDE</h4><small>TypeScript · VS Code · KaTeX</small></div><p>Расширение для конспектов. Индекс разрешает ссылки между определениями, теоремами и доказательствами, а также обнаруживает неоднозначные ссылки.</p><a aria-label="Открыть University IDE на GitHub" href="https://github.com/zyryanovdio/university-ide-core/blob/main/src/knowledge.ts">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Тренажёр по C++</h4><small>JavaScript</small></div><p>Распределяет вопросы до даты экзамена. Оценивает время по завершённым попыткам, учитывает уже потраченные минуты и выделяет время на пробный ответ.</p><a aria-label="Открыть Тренажёр по C++ на GitHub" href="https://github.com/zyryanovdio/study-scheduler/blob/main/schedule.mjs">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry"><div><h4>База по матанализу</h4><small>SQLite · JavaScript</small></div><p>Локальный поиск по темам и определениям со ссылками на источники. Учебные материалы и конспекты остаются в локальном хранилище.</p><span>Описание</span></article>
+        <article class="entry"><div><h4>Подготовка к сессии</h4><small>HTML · JavaScript</small></div><p>Локальный навигатор по предметам и контрольным работам. Выбранный раздел отражается в адресе страницы, поэтому к нему можно вернуться по ссылке.</p><span>Описание</span></article>
+        <article class="entry code"><div><h4>Время жизни объектов</h4><small>C++23</small></div><p>Счётчики созданных и живых экземпляров показывают разницу между копированием объекта и присваиванием. Тест проверяет выход из вложенных областей видимости.</p><a aria-label="Открыть Время жизни объектов на GitHub" href="https://github.com/zyryanovdio/cpp-practice/blob/main/lifetime/test.cpp">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Представление чисел</h4><small>C++23 · IEEE 754</small></div><p>Лабораторная работа. Через bit_cast можно увидеть знак, порядок и мантиссу float и проверить, как скобки меняют результат сложения.</p><a aria-label="Открыть Представление чисел на GitHub" href="https://github.com/zyryanovdio/cpp-practice/blob/main/floating_point.cpp">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="entry code"><div><h4>Задачи контеста</h4><small>C++</small></div><p>Из подборки решений оставлена задача о максимальной площади прямоугольника. Однопроходный алгоритм использует постоянный объём дополнительной памяти.</p><a aria-label="Открыть Задачи контеста на GitHub" href="https://github.com/zyryanovdio/cpp-practice/blob/main/rectangles.cpp">Код <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+      </details>
+      <p class="empty" hidden>Ничего не нашлось. Попробуйте другой запрос или снимите фильтр.</p>
     </section>
   </main>
   <footer class="wrap">

@@ -6,6 +6,14 @@ I build APIs and web apps and study software engineering at HSE University. I’
 
 [Portfolio](https://zyryanovdio.github.io/zyryanovdio/) · [Telegram](https://t.me/dionoctis) · [Русский](README.md)
 
+## Code samples
+
+[Markdown indexing](https://github.com/zyryanovdio/university-ide-core) · [SQLite outbox](https://github.com/zyryanovdio/telegram-workflows) · [Audio processing](https://github.com/zyryanovdio/swift-audio-core) · [Game simulation](https://github.com/zyryanovdio/peresyad-engine)
+
+[App logic](https://github.com/zyryanovdio/swift-app-logic) · [Booking calendar](https://github.com/zyryanovdio/booking-calendar) · [Study scheduler](https://github.com/zyryanovdio/study-scheduler) · [C++](https://github.com/zyryanovdio/cpp-practice)
+
+[Full project index in Russian](projects/README.md)
+
 ## Handling a lost response
 
 The CRM saved the lead but the client never received the confirmation. Should a retry create a second lead? [Try it in your browser](https://zyryanovdio.github.io/zyryanovdio/#lab).

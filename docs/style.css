@@ -146,3 +146,37 @@ footer a:hover {color:var(--fg)}
   nav {justify-content:space-between;font-size:15px;gap:8px}
   .mark {font-size:20px}
 }
+.catalog-link {display:inline-block;margin-bottom:38px;color:var(--accent);font-size:18px}
+.catalog-link:hover {color:var(--fg)}
+.archive {padding:52px 0 72px;border-top:1px solid var(--rule)}
+.archive h2 {margin-bottom:32px}
+.tools:not([hidden]) {display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-bottom:32px}
+.tools label {display:flex;gap:10px;align-items:center}
+.tools input[type=search] {border:none;border-bottom:1px solid var(--muted);padding:10px 3px;background:none;font:inherit;color:var(--fg);width:min(52vw,320px)}
+.tools input::placeholder {color:var(--muted);opacity:.8}
+.tools input[type=checkbox] {width:18px;height:18px;accent-color:var(--accent);margin:0}
+.tools output {color:var(--muted)}
+.collection {border-top:1px solid var(--rule)}
+.collection summary {display:flex;align-items:center;gap:16px;cursor:pointer;padding:24px 0;font-size:clamp(23px,2.4vw,38px);line-height:1.15;letter-spacing:-.04em;font-weight:540;list-style:none}
+.collection summary::-webkit-details-marker {display:none}
+.collection summary:hover {color:var(--accent)}
+.collection summary::after {content:'+';margin-left:auto;color:var(--accent);font-weight:400}
+.collection[open] summary::after {content:'−'}
+.collection summary span {font-size:16px;letter-spacing:0;color:var(--muted)}
+.entry:not([hidden]) {position:relative;display:grid;grid-template-columns:30% 1fr 96px;gap:4%;padding:24px 0;border-top:1px solid var(--rule)}
+.entry h4 {font-size:clamp(19px,1.62vw,26px);line-height:1.2;margin:0;font-weight:540;letter-spacing:-.03em}
+.entry small {margin-top:6px}
+.entry p,.entry>span {color:var(--muted)}
+.entry>a,.entry>span {justify-self:end;font-size:15px}
+.entry>a {font-weight:550;color:var(--accent)}
+.entry>a::after {position:absolute;content:'';inset:0}
+.entry:has(a):hover h4,.entry:has(a):hover a {color:white;text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:760px){
+  .archive {padding:36px 0}
+  .tools:not([hidden]) {gap:18px}
+  .tools label:first-child {width:100%}
+  .tools input[type=search] {flex:1;min-width:0}
+  .collection summary {gap:10px}
+  .entry:not([hidden]) {grid-template-columns:1fr;gap:12px}
+  .entry>a,.entry>span {justify-self:start}
+}
