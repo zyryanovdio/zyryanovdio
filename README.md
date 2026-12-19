@@ -1,8 +1,8 @@
-[![Демид Зырянов — Backend / Full-stack developer. Go, TypeScript, PostgreSQL](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/cover.jpg)](https://zyryanovdio.github.io/zyryanovdio/)
+[![Демид Зырянов — Веб-разработчик. Go, TypeScript, PostgreSQL](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/docs/embroidery.webp)](https://zyryanovdio.github.io/zyryanovdio/)
 
 **[Портфолио ↗](https://zyryanovdio.github.io/zyryanovdio/)**　 [Все работы](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/README.md)　 [Запустить Go в браузере](https://zyryanovdio.github.io/zyryanovdio/#lab)　 [Telegram](https://t.me/dionoctis)　 [English](https://github.com/zyryanovdio/zyryanovdio/blob/main/EN.md)
 
-Учусь на программной инженерии в НИУ ВШЭ. Разрабатываю API и веб-приложения. Ищу работу на неполный день, удалённо или в гибридном формате в Москве.
+Разрабатываю веб-сервисы на **Go** и **TypeScript**, работаю с **PostgreSQL**. Учусь на программной инженерии в НИУ ВШЭ. Ищу работу на неполный день, удалённо или в гибридном формате в Москве.
 
 ## Открытый код
 

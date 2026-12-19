@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Демид Зырянов — Backend / Full-stack developer</title>
+  <title>Демид Зырянов — веб-разработчик</title>
   <meta name="description" content="Разработка на Go и TypeScript. CRM для Главлеса, API интернет-магазина и Buddy. Открытый пример обработки повторных запросов на Go и SQLite.">
   <meta name="theme-color" content="#08142d">
-  <meta property="og:image" content="https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/assets/cover.jpg">
+  <meta property="og:image" content="https://zyryanovdio.github.io/zyryanovdio/embroidery.webp">
+  <meta property="og:image:alt" content="Демид Зырянов. Вышивка на тёмно-синей ткани">
   <link rel="icon" href="icon.png">
   <link rel="preload" href="golos-text-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <link rel="stylesheet" href="trace.css">
   <script type="module" src="app.js?v=4"></script>
 </head>
@@ -28,16 +29,14 @@
   </header>
   <main>
     <section class="intro" aria-label="Обо мне">
-      <div class="wrap">
-        <div class="picture"><img fetchpriority="high" width="1152" height="1152" src="patch.webp" alt="Синяя вышивка с медведем"></div>
-        <div class="byline">
-          <p class="role">Backend / Full-stack developer</p>
-          <h1>Демид<br>Зырянов</h1>
-          <p class="bio">Пишу на Go и TypeScript, работаю с PostgreSQL. <br>Учусь на программной инженерии в ВШЭ.</p>
-          <div class="links">
-            <a class="primary" href="#lab"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M7 4 1 10 7 16 M17 4 23 10 17 16 M14 1 10 19" stroke="currentColor" stroke-width="2" fill="none"/></svg> Запустить пример на Go</a>
-            <a class="plain" href="#work">Проекты ↓</a>
-          </div>
+      <h1><img src="embroidery.webp" srcset="embroidery-small.webp 1011w, embroidery.webp 2022w"
+               sizes="(max-width: 760px) 100vw, min(88vw, 1360px)" width="2022" height="778"
+               fetchpriority="high" alt="Демид Зырянов"></h1>
+      <div class="wrap byline">
+        <p class="bio">Разрабатываю веб-сервисы на Go и TypeScript, работаю с PostgreSQL. Учусь на программной инженерии в ВШЭ.</p>
+        <div class="links">
+          <a class="plain" href="#work">Проекты ↓</a>
+          <a class="primary" href="#lab">Запустить пример на Go</a>
         </div>
       </div>
     </section>
