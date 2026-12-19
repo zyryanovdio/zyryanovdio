@@ -1,4 +1,4 @@
-[![Демид Зырянов — Веб-разработчик. Go, TypeScript, PostgreSQL](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/docs/embroidery.webp)](https://zyryanovdio.github.io/zyryanovdio/)
+[![Демид Зырянов — Веб-разработчик. Go, TypeScript, PostgreSQL](https://raw.githubusercontent.com/zyryanovdio/zyryanovdio/main/docs/playfair-caps.webp)](https://zyryanovdio.github.io/zyryanovdio/)
 
 **[Портфолио ↗](https://zyryanovdio.github.io/zyryanovdio/)**　 [Все работы](https://github.com/zyryanovdio/zyryanovdio/blob/main/projects/README.md)　 [Запустить Go в браузере](https://zyryanovdio.github.io/zyryanovdio/#lab)　 [Telegram](https://t.me/dionoctis)　 [English](https://github.com/zyryanovdio/zyryanovdio/blob/main/EN.md)
 

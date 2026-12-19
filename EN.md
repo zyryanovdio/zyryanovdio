@@ -1,4 +1,4 @@
-[![Demid Zyryanov — Go, TypeScript and PostgreSQL](docs/embroidery.webp)](https://zyryanovdio.github.io/zyryanovdio/)
+[![Demid Zyryanov — Go, TypeScript and PostgreSQL](docs/playfair-caps.webp)](https://zyryanovdio.github.io/zyryanovdio/)
 
 # Demid Zyryanov
 
